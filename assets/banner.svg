@@ -68,7 +68,7 @@
     <!-- Eyebrow status indicator -->
     <circle cx="61" cy="62" r="7" fill="#58a6ff" opacity="0.16" />
     <circle cx="61" cy="62" r="3.2" fill="#58a6ff" />
-    <text x="77" y="66" class="mono" font-size="11.5" fill="#8b949e" letter-spacing="1.4">SINGH08042007  ·  DEEPINDERSINGH.ME</text>
+    <text x="77" y="66" class="mono" font-size="11.5" fill="#8b949e" letter-spacing="1.4">SINGH08042007  ·  PORTFOLIO</text>
 
     <!-- Name headline -->
     <text x="56" y="124" class="sans" font-size="44" font-weight="700" fill="#f0f6fc" letter-spacing="-0.8">Deepinder Singh</text>

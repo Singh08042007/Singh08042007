@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Deepinder Singh — Building Zanqir · AI, Web3 &amp; Systems" width="100%" />
 
 <p>
-  <a href="https://deepindersingh.me">deepindersingh.me</a>
+  <a href="https://deepindersingh.me">Portfolio</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/deepinder-singh-april2007/">LinkedIn</a>
   &nbsp;·&nbsp;
@@ -22,7 +22,7 @@
 
 - **Building** **Zanqir** — a startup platform built for college students.
 - **Focusing on** Artificial Intelligence (AI), Web3, and Data Structures & Algorithms (DSA) to strengthen engineering fundamentals and problem-solving depth.
-- **Portfolio** — explore my projects and background at [deepindersingh.me](https://deepindersingh.me).
+- **Selected Work** — explore my projects and background on my [Portfolio](https://deepindersingh.me).
 
 ### Tech Stack
 
