@@ -1,26 +1,52 @@
-<img width="1536" height="1024" alt="ChatGPT Image May 21, 2026, 12_24_58 PM" src="https://github.com/user-attachments/assets/673fc1c0-899e-453d-a4f9-44f87ca7f825" />
+<div align="center">
 
-# 💫 About Me:
-🔭 I’m currently working on Zanqir Startup — a platform built for college students<br>🌱 I’m currently learning Web3, Artificial Intelligence (AI), and improving my Data Structures & Algorithms (DSA) skills to strengthen my problem-solving and development abilities.<br>🌐 You can know more about me and my work through my personal portfolio website:<br>deepindersingh.me
+<img src="./assets/banner.png" alt="Deepinder Singh" width="100%" />
 
+<h1>Deepinder Singh</h1>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/deep__cheema__2007/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepinder-singh-april2007/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@cheema3364) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:singhdeepinder414@gmail.com) 
+<p>Building Zanqir &nbsp;·&nbsp; Exploring AI, Web3 &amp; Systems</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Singh08042007&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Singh08042007&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Singh08042007&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p>
+  <a href="https://deepindersingh.me">deepindersingh.me</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/deepinder-singh-april2007/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:singhdeepinder414@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@cheema3364">YouTube</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/deep__cheema__2007/">Instagram</a>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Singh08042007&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Singh08042007&icon=0&color=0)](https://visitcount.itsvg.in)
 
+### About
 
+- **Building** **Zanqir** — a startup platform built for college students.
+- **Focusing on** Artificial Intelligence (AI), Web3, and Data Structures & Algorithms (DSA) to strengthen engineering fundamentals and problem-solving depth.
+- **Portfolio** — explore my projects and background at [deepindersingh.me](https://deepindersingh.me).
+
+### Tech Stack
+
+| Category | Stack |
+| :--- | :--- |
+| **Languages** | ![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=e6edf3) ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=e6edf3) ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=e6edf3) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=e6edf3) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=e6edf3) ![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=e6edf3) ![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=e6edf3) |
+| **Frontend & Mobile** | ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=e6edf3) ![React Native](https://img.shields.io/badge/React%20Native-161b22?style=flat-square&logo=react&logoColor=e6edf3) |
+| **Backend & Cloud** | ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=e6edf3) ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=e6edf3) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=e6edf3) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=e6edf3) ![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=e6edf3) ![Netlify](https://img.shields.io/badge/Netlify-161b22?style=flat-square&logo=netlify&logoColor=e6edf3) ![Render](https://img.shields.io/badge/Render-161b22?style=flat-square&logo=render&logoColor=e6edf3) |
+| **Data & AI** | ![Pandas](https://img.shields.io/badge/Pandas-161b22?style=flat-square&logo=pandas&logoColor=e6edf3) ![NumPy](https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=e6edf3) ![Anaconda](https://img.shields.io/badge/Anaconda-161b22?style=flat-square&logo=anaconda&logoColor=e6edf3) |
+| **Workflow & Design** | ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=e6edf3) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=e6edf3) ![GitLab](https://img.shields.io/badge/GitLab-161b22?style=flat-square&logo=gitlab&logoColor=e6edf3) ![Canva](https://img.shields.io/badge/Canva-161b22?style=flat-square) |
+
+### GitHub Overview
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Singh08042007&show_icons=true&hide_border=false&bg_color=0d1117&border_color=21262d&title_color=f0f6fc&text_color=8b949e&icon_color=58a6ff&ring_color=58a6ff&border_radius=8" alt="Deepinder Singh's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Singh08042007&layout=compact&hide_border=false&bg_color=0d1117&border_color=21262d&title_color=f0f6fc&text_color=8b949e&border_radius=8" alt="Top Languages" height="165" />
+</p>
+
+---
+
+<p align="center">
+  Open to meaningful collaborations and conversations — <a href="mailto:singhdeepinder414@gmail.com">singhdeepinder414@gmail.com</a>
+</p>
