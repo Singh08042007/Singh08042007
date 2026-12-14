@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Deepinder Singh" width="100%" />
-
-<h1>Deepinder Singh</h1>
-
-<p>Building Zanqir &nbsp;·&nbsp; Exploring AI, Web3 &amp; Systems</p>
+<img src="./assets/banner.svg" alt="Deepinder Singh — Building Zanqir · AI, Web3 &amp; Systems" width="100%" />
 
 <p>
   <a href="https://deepindersingh.me">deepindersingh.me</a>
